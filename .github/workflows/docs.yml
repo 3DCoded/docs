@@ -24,5 +24,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
+      - name: Wait for artifact availability
+        run: sleep 15
       - uses: actions/deploy-pages@v4
         id: deployment
