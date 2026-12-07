@@ -9,6 +9,7 @@ repo_name = "3DCoded"
 nav = [
     {"Home" = "index.md"},
     {"3MS" = "https://3ms.3dcoded.xyz"},
+    { "RackRunner" = "https://rack.3dcoded.xyz" },
     {"DynamicMacros" = [
         "DynamicMacros/index.md",
         "DynamicMacros/github.md",
